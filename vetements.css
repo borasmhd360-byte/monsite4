@@ -1,0 +1,127 @@
+.vetements{ /*div  du premier block*/
+    display: flex;
+    flex-direction: column;
+width: 300px;
+height: 300px;
+flex-wrap: wrap;
+justify-content: space-around;
+gap: 40px;
+margin-left: 40px;
+margin-top: 80px;
+}
+.vetement1:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}
+
+
+.vetements2{
+    display: flex;
+    flex-direction: column;
+width: 300px;
+height: 300px;
+flex-wrap: wrap;
+justify-content: space-around;
+gap: 40px;
+margin-top: 130px;
+margin-left: 40px;
+}
+.vetement2:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}
+.vetement3:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}.vetement4:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}.vetement5:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}.vetement6:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}
+.vetement7:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}.vetement8:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}.vetement9:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}
+.vetement10:hover{ 
+     transform: scale(1.2);
+    transition: transform 0,3s ease;
+    
+}
+.retour{
+    display: flex;
+    flex-direction: column;
+width: 100px;
+height: 100px;
+flex-wrap: wrap;
+justify-content: space-around;
+gap: 40px;
+margin-top: 140px;
+}
+h3{
+    border: 1px solid;
+    background-color: antiquewhite;
+    text-align: center;
+    border-radius: 10px;
+    
+    
+    
+    
+}
+.menu{
+    display: flex;
+    flex-direction: column;
+width: 100px;
+height: 100px;
+flex-wrap: wrap;
+justify-content: space-around;
+gap: 40px;
+margin-top: 90px;
+}
+a{
+    text-decoration: none;
+}
+body {
+   background:url(Logos/fond3.png) ;
+   background-size:  cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   
+    
+}
+
+.petitbackground{
+
+padding: 20px 50px 0px 50px;
+margin-top: 40px;
+
+
+}
+.nom{
+    display: flex;
+    flex-direction: row;
+    
+}
+.a{
+    display: flex;
+    flex-direction: row;
+}

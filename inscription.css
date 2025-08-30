@@ -1,0 +1,138 @@
+.formulaires{ /*grande div du formulaire*/
+  
+   text-align: center;
+   width: 400px;
+   height: 580px;
+   background-color: rgba(89, 143, 140, 0.877);
+   border: 1px solid;
+   text-align: center;
+   align-content: center;
+   margin-left: 420px;
+   margin-top: 80px;
+   margin-bottom: 70px;
+   
+   }
+    
+
+
+
+
+body{
+    background-image: url(Logos/fond3.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.form1{ /*sous div*/
+
+  
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+
+  
+  
+}
+.form2{
+
+ 
+  text-align: center;
+  align-items: center;
+  margin-left: 14px;
+  margin-bottom: 20px;
+
+}
+.form3{
+
+ 
+  text-align: center;
+  align-items: center;
+  margin-right: 30px;
+  margin-bottom: 20px;
+
+  
+}
+.form4{
+
+ 
+  text-align: center;
+  align-items: center;
+  margin-bottom: 20px;
+
+  
+}
+.form4{
+
+ 
+  text-align: center;
+  align-items: center;
+  
+}
+.form5{
+
+ 
+  text-align: center;
+  align-items: center;
+  margin-right: 80px;
+  
+}
+button{
+
+ 
+  text-align: center;
+  align-items: center;
+  margin-bottom: 70px;
+  border-radius: 10px;
+  height: 30px;
+  background-color: orange;
+  color:orange;
+  border: 1px solid;
+  cursor: pointer;
+  
+ 
+ 
+}
+
+
+.titre{ /*titre du h1*/
+   margin-bottom: 100px;
+   color: goldenrod;
+
+}
+input{
+height: 30px;
+border-radius: 20px;
+   
+
+}
+a{
+   text-decoration: none; /*retrait de decoration*/
+
+   
+
+}
+button:hover { /*transformation du button*/
+  cursor: pointer;
+  transition: transform ease 3s;
+  background-color: green;
+   
+
+   
+
+}
+
+.a{
+    display: flex;
+    flex-direction: row;
+    
+}
+   
+   
+
+    
+   
+   
+
+
+

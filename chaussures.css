@@ -1,0 +1,123 @@
+.chaussures1 {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 300px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 40px;
+    margin-left: 40px;
+    margin-top: 80px;
+    
+    
+}
+
+
+
+
+
+
+
+.chaussures2 {
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 200px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 40px;
+    margin-top: 180px;
+    margin-left: 40px;
+}
+
+
+
+
+h3 {
+    border: 1px solid;
+    background-color: antiquewhite;
+    border-radius: 10px;
+    text-align: center;
+
+
+
+
+
+}
+
+
+body {
+    background-image: url(Logos/fond3.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100%;
+    
+    
+    
+    
+}
+button{
+    margin-top: 90px;
+    margin-left: 10px;
+    
+
+}
+.chaussure1:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure2:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure3:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure4:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure5:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure6:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure7:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure8:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure9:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+.chaussure10:hover{
+    transform: scale(1.2);
+    transition: transform 0,3s ease;
+}
+a{
+    text-decoration: none;
+    
+}
+.a{
+    display: flex;
+    flex-direction: row;
+    
+}
+
+.petitbackground{
+    margin-top: 30px;
+     padding: 10px 50px 10px 50px;
+     margin-right: 30px;
+     
+}
+
